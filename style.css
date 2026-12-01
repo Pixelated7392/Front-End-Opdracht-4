@@ -55,8 +55,12 @@ body {
     background-image: url("https://picsum.photos/id/1027/1920/1080");
 }
 
+/* Op de service pagina staat de tekst zonder zwart blok op de foto.
+   Een donkere laag (linear-gradient) over de foto houdt de witte tekst leesbaar. */
 .hero-service {
-    background-image: url("https://picsum.photos/id/1048/1920/1080");
+    background-image:
+        linear-gradient(rgba(0, 0, 0, 0.55), rgba(0, 0, 0, 0.55)),
+        url("https://picsum.photos/id/1048/1920/1080");
 }
 
 .hero-contact {
