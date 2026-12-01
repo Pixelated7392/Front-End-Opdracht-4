@@ -1,0 +1,100 @@
+/* =========================================
+   Opdracht 4 - Navbar en Banner
+   De plek van de navigatie en de banner-tekst regelen we
+   zoveel mogelijk met Bootstrap utility classes in de HTML
+   (position-*, top-*, start-*, translate-middle-*, ...).
+   Hier staan alleen de afmetingen, kleuren en lettertypes.
+   ========================================= */
+
+body {
+    font-family: "Gill Sans", "Gill Sans MT", Calibri, sans-serif;
+    background-color: #e9e9e9;
+}
+
+/* ---------- Navigatie ---------- */
+
+/* Eigen utility class: zwarte achtergrond voor de navbar */
+.nav-zwart {
+    background-color: #000;
+}
+
+.navbar .nav-link {
+    color: #fff;
+}
+
+.navbar .nav-link:hover {
+    color: #2fa4e7;
+}
+
+/* Het streepje tussen Login en Register */
+.scheiding {
+    color: #fff;
+    padding: 0.5rem 0;
+}
+
+/* Login en Register zijn onderstreept zoals in het voorbeeld */
+.account .nav-link {
+    text-decoration: underline;
+}
+
+/* ---------- Hero banner ---------- */
+
+.hero {
+    height: 100vh;
+    width: 100%;
+    background-position: center center;
+    background-size: cover;
+}
+
+/* Elke pagina zijn eigen achtergrondafbeelding */
+.hero-home {
+    background-image: url("https://picsum.photos/id/1067/1920/1080");
+}
+
+.hero-about {
+    background-image: url("https://picsum.photos/id/1027/1920/1080");
+}
+
+.hero-service {
+    background-image: url("https://picsum.photos/id/1048/1920/1080");
+}
+
+.hero-contact {
+    background-image: url("https://picsum.photos/id/1044/1920/1080");
+}
+
+/* Het zwarte blokje met tekst in de banner */
+.hero-card {
+    padding: 1em 1.5em;
+    color: #fff;
+    background-color: #000;
+    max-width: 350px;
+}
+
+/* Op de service pagina heeft de tekst geen zwart blok */
+.hero-card.transparant {
+    background-color: transparent;
+}
+
+.hero-card h2 {
+    font-family: "Courier New", Courier, monospace;
+    font-weight: bold;
+}
+
+/* Blauwe knop zoals in het voorbeeld */
+.hero-card .btn {
+    background-color: #2fa4e7;
+    border: none;
+}
+
+/* ---------- Inhoud onder de banner ---------- */
+
+.inhoud {
+    min-height: 100vh; /* genoeg ruimte om te kunnen scrollen */
+    padding: 40px 0;
+}
+
+.inhoud h2 {
+    font-family: "Courier New", Courier, monospace;
+    font-weight: bold;
+}
